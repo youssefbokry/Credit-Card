@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    color: white;
+    font-family: sans-serif;
+}
+.background{
+    margin-left: 40px;
+    width:  560px;
+    height: 500px;
+    
+    position: relative;
+    left: 20px;
+    padding-bottom:
+    50px ;
+    margin: auto;
+    margin-top: 0 ;
+  
+}
+.background::before{
+  content: '';
+  position: absolute;
+  top: 0;
+  transform: translate(30px ,60px);
+  width: 250px;
+  height: 250px;
+  background-image: linear-gradient(to right ,rgb(117, 9, 90),rgb(177, 8, 154),rgb(209, 206, 206));
+  border-radius: 50%;
+  margin-top: 0 ;
+}
+.background::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    transform: translate(300px ,280px);
+    width: 250px;
+    height: 250px;
+    background-image: linear-gradient(to right ,rgb(117, 9, 90),rgb(177, 8, 154),rgb(209, 206, 206));
+    border-radius: 50%;
+    margin:auto;
+    margin-top: 0 ;
+   
+  }
+.CONT{
+   width: 100%;
+   height: 100vh;
+   background: rgb(0, 0, 0);
+  }
+.front-cart{
+    width: 350px;
+    height: 220px;
+    backdrop-filter: blur(25px);
+    position: absolute;
+    top: 230px;
+    left: 130px;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.055);
+    border-radius: 25px;
+    box-shadow: 0 0 5px 2px rgba(255, 255, 255, 0.301);
+   
+    transition: 0.6S;
+    
+    
+}
+.front-cart:hover{
+ transition: 0.6S;
+ transform: rotateY(180px);
+  
+    
+    
+}
+
+.navbar1{
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    gap: 25px;
+    margin: 15Px 10px;
+
+
+}
+.logo,.pus{
+    width: 50px;
+    height: 40px;
+}
+.pus{
+    width: 60px;
+    height: 50px;
+    position: relative;
+    left: 50px;
+}
+.h1a{
+    font-size: 18px;
+    position: relative;
+    top: 12px;
+    right: 20px;
+   font-weight: lighter;
+ 
+   
+}
+.logo{
+    width: 50px;
+    height: 30px;
+    position: relative;
+    top: 10px;
+    margin-left:10px  ;
+}
+h1 ,p{
+    font-size: 10px;
+}
+.section{
+    position: absolute;
+    top: 100px;
+    margin: 15px;
+    width: 100%;
+}
+.CARTNUMBER{
+    font-size: 13PX;
+    position: absolute;
+    bottom: 80px;
+    left: 13px;
+}
+.number{
+    font-size: 20px;
+    position: relative;
+    top: 10px;
+    left: 13px;
+    font-weight: normal;
+}
+.prem{
+    font-size: 17px;
+    position: relative;
+    top: 20px;
+    left: 13px;
+    font-weight: normal;
+}
+.valid{
+    font-size: 15px;
+    position: relative;
+    bottom: 12px;
+    left: 250px;
+    font-weight: normal;
+}
+.FIVE{
+    font-size: 15px;
+    position: relative;
+    bottom: 12px;
+    left: 260px;
+    font-weight: normal;
+}
+.back-cart{
+    width: 350px;
+    height: 220px;
+    backdrop-filter: blur(25px);
+    position: relative;
+    top: 230px;
+    left: 130px;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.055);
+    border-radius: 25px;
+    box-shadow: 0 0 5px 2px rgba(255, 255, 255, 0.301);
+    
+    
+}
+.back-cart{
+   position: relative;
+   transform: rotateY(180deg);
+   backface-visibility: hidden;
+   transition: 0.6S;
+}
+.pA{
+  position: relative;
+  top: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+  font-size: 9PX;
+   
+
+}
+.pD{
+    position: absolute;
+top: 40px;
+    background: black;
+    width:100%;
+    height:     40px;
+    
+}
+.pB{
+  position: absolute;
+  top: 107px;
+  left: 270px;
+  font-size: 16px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  font-style: italic;
+  padding: 4px ;
+  border-radius: 7px;
+}
+.pF{
+    width: 250px;
+    height: 40px;
+    background-image: repeating-linear-gradient(
+        #fff,
+        #fff 3px,
+        #cacaca 0px,
+        #d3d3d3 9px
+    );
+    position: absolute;
+    top: 100PX;
+    left: 26px;
+    border-radius: 7px;
+   
+}
+.pC{
+    font-size: 10px;
+}
+.lorem{
+    margin: 144px 20px;
+  
+}
+
